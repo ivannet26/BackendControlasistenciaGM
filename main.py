@@ -51,6 +51,8 @@ app.add_middleware(
         "http://127.0.0.1:3000",
         # Producción (Render)
         "https://frontendcontrolasistenciagm.onrender.com",
+        # Producción (Railway)
+        "https://frontendcontrolasistenciagm-production.up.railway.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
